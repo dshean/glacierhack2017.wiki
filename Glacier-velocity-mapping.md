@@ -4,7 +4,13 @@ The Hindu Kush-Himalayan (HKH) region holds the largest mass of ice in Central A
 The Khumbu glacier in Nepal flows south-west from the Everest Massif. Around 40% of total coverage at elevations above 6000 m. Previous field studies in the 1970s yield velocities around 70 m/yr in Everest Base Camp, 30 /yr in Gorak Shep, and 2 m/year in Lobuche. Satellite feature tracking has been applied previously to Himalayan glaciers. A previous study found the lowermost 3-4 km of Khumbu to be stagnant while from that point found glacier flow increasing up to ~20 m/yr based on maximum detectable flow based on the 1992/2002 period using ERS-1/-2 SAR (Quincey et al. 2009). 
 
 **Methods**  
-We used the NASA Ames Stereo Pipeline (ASP) correlator to generate ASP disparity maps.The ASP correlator is fast, memory-efficient, multi-threaded, and generalized. This means it can be used for efficient feature tracking operations on two arbitrary input rasters acquired at different times. The second step involved converting output ASP disparity map to m/yr. We used [vmap.py ](https://github.com/dshean/vmap) function (Shean, D.E.,, 2016)
+We used the NASA Ames Stereo Pipeline (ASP) correlator to generate ASP disparity maps.The ASP correlator is fast, memory-efficient, multi-threaded, and generalized. This means it can be used for efficient feature tracking operations on two arbitrary input rasters acquired at different times. The second step involved converting output ASP disparity map to m/yr. We used [vmap.py ](https://github.com/dshean/vmap) function (Shean, D.E.,, 2016). Once we tested this workflow on low-resolution DEMs, we processed the workflow for all possible pairs of DEMs generated for the 2013-2016 period which generated 235 velocity images.
+
+[Figure 1. Insert stf-workflow]  
+
+[Figure 2. Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.]  
+
+[Figure 3. Median velocity map (m/yr) for the 2013-2016 period.}    
 
 **References**  
 
