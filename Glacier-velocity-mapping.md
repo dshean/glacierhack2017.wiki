@@ -9,13 +9,16 @@ We used the NASA Ames Stereo Pipeline (ASP) correlator to generate ASP disparity
 For the code formats, refer to command-line examples [vmap.git](https://github.com/dshean/vmap)
 
 ![Figure 1. Workflow for glacier velocity mapping](https://github.com/dshean/glacierhack2017/blob/master/img/sft-workflow.png)
-Figure 1. Workflow for glacier velocity mapping
+**Figure 1. **Workflow for glacier velocity mapping
 
 ![khumbu test run](https://github.com/dshean/glacierhack2017/blob/master/img/khumbu_8m_test.png)
-Figure 2. Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.  
+**Figure 2.** Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.  
 
 ![hma median vel](https://github.com/dshean/glacierhack2017/blob/master/img/mosaic-tile-0-median_fig.png)
-Figure 3. Median velocity map (m/yr) for the 2013-2016 period.
+**Figure 3.** Median velocity map (m/yr) for the 2013-2016 period.
+
+![khumbu - sentinel](https://github.com/dshean/glacierhack2017/blob/master/img/Khumbu_16vel_Sentenel.jpeg)
+**Figure 4.** Velocity map for Khumbu between March 13 and November 19, 2016 using Sentinel-2.
 
 **References**  
 
