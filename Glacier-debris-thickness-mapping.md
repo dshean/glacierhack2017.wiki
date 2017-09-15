@@ -77,7 +77,7 @@ Our function `sensible_heat_flux` calculates the sensible heat flux using NCEP d
 
 To calculate debris thickness, we invert the nonlinear model for ground heat flux:
 
-![Nonlinear ground heat flux equation](https://github.com/dshean/glacierhack2017/blob/master/wiki_img/NonlinearGroundHeatFlux.JPG?raw=true))
+![Nonlinear ground heat flux equation](https://github.com/dshean/glacierhack2017/blob/master/wiki_img/NonlinearGroundHeatFlux.JPG?raw=true)
 
 where
 
@@ -91,5 +91,7 @@ We plug this equation, the net radiation flux, and the sensible heat flux into t
 
 Our function `debris_thickness` calculates debris thickness _d_ using the calculated net radiation flux and sensible heat flux, the defined constants for _G<sub>ratio</sub>_ and _k<sub>eff</sub>_, and an estimated _T<sub>S</sub>_.
 
-## Running the script
+## A work in progress...
 Currently, the script calculates 'debris thickness' for the entire globe. The imagery needs to be filtered down to just the area of the Khumbu Glacier. This should be easy to implement - I just need a polygon to outline the glacier.
+
+We would like to use the output of the surface temperature script in the energy balance model, instead of assuming a constant surface temperature. This will require correlating the dates of Landsat imagery used to calculate surface temperature with the dates of NCEP imagery used in the energy balance model. This filtering problem will not be as easy to implement. 
