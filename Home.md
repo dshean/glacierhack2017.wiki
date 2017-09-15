@@ -1,6 +1,8 @@
 # Glacierhack 2017 Results
 
-## Overview
+**See individual pages on right side of page!**
+
+## Site
 
 We identified a common study site to explore: [Khumbu Glacier, Nepal](https://en.wikipedia.org/wiki/Khumbu_Glacier)
 
@@ -9,10 +11,3 @@ We identified a common study site to explore: [Khumbu Glacier, Nepal](https://en
 
 ![Khumbu DEM gallery](https://github.com/dshean/glacierhack2017/blob/master/img/dem_gallery_sm.jpg)
 *Available DEM timestamps*
-
-## Sub-projects (see results in pages on right side of page)
-
-### Velocity mapping
-### Geodetic glacier mass balance from elevation changes
-### Debris cover mapping and thickness calculation in GEE
-### Illumination simulation for total irradiance
