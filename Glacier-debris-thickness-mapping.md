@@ -111,4 +111,6 @@ Our function `debris_thickness` calculates debris thickness _d_ using the calcul
 ## A work in progress...
 Currently, the script calculates 'debris thickness' for the entire globe. The imagery needs to be filtered down to just the area of the Khumbu Glacier. This should be easy to implement - I just need a polygon to outline the glacier.
 
-We would like to use the output of the surface temperature script in the energy balance model, instead of assuming a constant surface temperature. This will require correlating the dates of Landsat imagery used to calculate surface temperature with the dates of NCEP imagery used in the energy balance model. This filtering problem will not be as easy to implement. 
+We would like to use the output of the surface temperature script in the energy balance model, instead of assuming a constant surface temperature. This will require correlating the dates of Landsat imagery used to calculate surface temperature with the dates of NCEP imagery used in the energy balance model. This filtering problem will not be as easy to implement.
+
+The NCEP imagery is too low-resolution to map thickness variations across the Khumbu Glacier. Gotta find higher-res climate data!
