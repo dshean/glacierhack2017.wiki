@@ -1,23 +1,13 @@
-# Geospatial libraries + Python
+## Geospatial libraries + Python
 * gdal
 * pygeotools
-* private repo 
+* packages housed in GitHub repositories 
 
 ### Pygeotools - Geodetic mass balance
 
 
-### Understanding Github workflows + Conda/Pip
-
-1. Install static version:  
-    - pip install git+https://github.com/tomderuijter/python-dem-shadows.git
-
-2. Option:  
-    - 'fork' 
-    - git clone https://github.com/mattols/python-dem-shadows.git 
-    - pip install -e . 
-
-    - git remote add upstream https://github.com/tomderuijter/python-dem-shadows.git
-
+### Github workflows + conda/pip
+    - https://github.com/tomderuijter/python-dem-shadows.git
 
 ### Combining methods
 * raster
