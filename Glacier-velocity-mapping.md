@@ -22,6 +22,10 @@ For the code formats, refer to command-line examples [vmap.git](https://github.c
 
 **Requirements**  
 [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo/#StereoPipeline)  
+[vmap repository](https://github.com/dshean/vmap)  
+
+Optional  
+[imview repository](https://github.com/dshean/imview)  
 
 **References**  
 
