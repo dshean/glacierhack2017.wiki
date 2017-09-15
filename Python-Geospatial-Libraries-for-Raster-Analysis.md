@@ -8,14 +8,14 @@
 
 ### Utilizing packages from personal GitHub repo
 
-1. Install static version:
+1. Install static version:  
     pip install git+https://github.com/perrygeo/python-rasterstats.git
 
-2. option:
-    'fork' https://github.com/perrygeo/python-rasterstats.git
-    #navigate to folder
-    git clone https://github.com/mattols/python-rasterstats.git
-    pip install -e .
+2. option:  
+    'fork' https://github.com/perrygeo/python-rasterstats.git 
+    #navigate to folder 
+    git clone https://github.com/mattols/python-rasterstats.git 
+    pip install -e . 
 
     git remote add upstream https://github.com/perrygeo/python-rasterstats.git
 
