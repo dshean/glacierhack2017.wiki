@@ -14,7 +14,7 @@ For the code formats, refer to command-line examples [vmap.git](https://github.c
 ![Khumbu test run](https://github.com/dshean/glacierhack2017/blob/master/img/khumbu_8m_test_run.png)
 **Figure 2.** Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.  
 
-![hma median vel](https://github.com/dshean/glacierhack2017/blob/master/img/mosaic-tile-0-median_fig.png)
+![](https://github.com/dshean/glacierhack2017/blob/master/img/mosaic-tile-0-median_fig.png)
 **Figure 3.** Median velocity map (m/yr) for the 2013-2016 period.
 
 ![khumbu - sentinel](https://github.com/dshean/glacierhack2017/blob/master/img/Khumbu_16vel_Sentenel.jpeg)
