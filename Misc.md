@@ -1,0 +1,2 @@
+## Lake drainage and avalanche accumulation
+![lake drainage](https://github.com/dshean/glacierhack2017/blob/master/img/20160422_0501_103001005444C600_103001005401B300-DEM_8m_trans_20161025_0524_104001002469AD00_1040010024438E00-DEM_8m_trans_dz_eul_fig_sm.jpg)
