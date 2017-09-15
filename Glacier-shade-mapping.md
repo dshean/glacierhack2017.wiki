@@ -6,18 +6,17 @@
 ### Pygeotools - Geodetic mass balance
 
 
-### Utilizing packages from personal GitHub repo
+### Understanding Github workflows
 
 1. Install static version:  
-    - pip install git+https://github.com/perrygeo/python-rasterstats.git
+    - pip install git+https://github.com/tomderuijter/python-dem-shadows.git
 
-2. option:  
-    - 'fork' https://github.com/perrygeo/python-rasterstats.git 
-    - #navigate to folder 
-    - git clone https://github.com/mattols/python-rasterstats.git 
+2. Option:  
+    - 'fork' 
+    - git clone https://github.com/mattols/python-dem-shadows.git 
     - pip install -e . 
 
-    - git remote add upstream https://github.com/perrygeo/python-rasterstats.git
+    - git remote add upstream https://github.com/tomderuijter/python-dem-shadows.git
 
 
 ### Combining methods
@@ -26,5 +25,4 @@
 * personal GitHub repo (shading)
 
 ![animation](https://github.com/dshean/glacierhack2017/blob/master/img/movie.gif)
-
 
