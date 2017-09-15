@@ -7,9 +7,10 @@
 
 
 ### Github workflows + conda/pip  
-    - Able to access many+++ tools and create unique environments. 
-    - edit/contribute to existing codes via GitHub
+- Able to access many+++ tools and create unique environments. 
+- edit/contribute to existing codes via GitHub
     - fork -> clone -> install -> edit -> push -> pull -> etc. 
+
     - https://github.com/tomderuijter/python-dem-shadows.git. 
     - ERROR: 'poor/no documentation & errors'
 
