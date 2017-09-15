@@ -4,14 +4,15 @@
 * packages housed in GitHub repositories 
 
 ### Pygeotools
-- Geodetic mass balance
+- Elevation difference
 
 - Additional tools/capabilities
 
 ### Github workflows + conda/pip  
-- Able to access many+++ tools and create unique environments. 
+- Able to access many tools and create unique environments. 
 - edit/contribute to existing codes via GitHub. 
-- fork -> clone -> install -> edit -> push -> pull -> etc.   
+- fork -> clone -> install -> edit -> push -> pull -> etc. 
+  
 - Repository:
     - https://github.com/tomderuijter/python-dem-shadows.git. 
     - ERROR: 'no/poor documentation & errors'
