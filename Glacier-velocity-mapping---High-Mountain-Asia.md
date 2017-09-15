@@ -1,1 +1,4 @@
-The Khumbu glacier in Nepal flows south-west from the Everest Massif. 40% of total coverage at elevations > 6000 m
+The Hindu Kush-Himalayan (HKH) region holds the largest mass of ice in Central Asia and is highly vulnerable to global climate change, experiencing significant warming (0.21 ± 0.08 ◦C/decade)  over the past few decades (Gautam et al., 2009). There is a strong evidence connecting recession of glacier ice to climatic adjustments associated with global warming.The goal of this #glacierhack session is to build on the findings of previous contributions towards glacier dynamics, glacier velocity in particular by using high-resolution DEM produced using high resolution imagery for the recent period. 
+
+The Khumbu glacier in Nepal flows south-west from the Everest Massif. 40% of total coverage at elevations above 6000 m. Previous field studies in the 1970s yield velocities around 70 m/yr in Everest Base Camp, 30 /yr in Gorak Shep, and 2 m/year in Lobuche. Satellite feature tracking  have been applied previously to Himalayan glaciers (Quincey et al. 2009).
+
