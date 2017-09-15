@@ -2,7 +2,9 @@
 
 ## Overview
 
-Khumbu Glacier, Nepal
+We identified a common study site to explore: Khumbu Glacier, Nepal
+
+![Khumbu DEM mosaic]('img/khumbu_DEM_8m_mos-tile-0_fig_sm.jpg')
 
 ## Sub-projects
 
