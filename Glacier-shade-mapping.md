@@ -20,7 +20,10 @@
     git remote add upstream https://github.com/perrygeo/python-rasterstats.git
 
 
+![animation](https://github.com/dshean/glacierhack2017/blob/master/img/movie.gif)
+
 ### Combining methods
 * raster
 * animations
 * personal GitHub repo (shading)
+
