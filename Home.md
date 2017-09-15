@@ -1,8 +1,8 @@
 # Glacierhack 2017 Results
 
-##See individual pages on right side of page ------------------------------------------->
+## See individual pages on right side of page ------------------------------------------->
 
-## Site
+## Study site
 
 We identified a common study site to explore: [Khumbu Glacier, Nepal](https://en.wikipedia.org/wiki/Khumbu_Glacier)
 
