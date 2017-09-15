@@ -1,6 +1,6 @@
 # Glacierhack 2017 Results
 
-**See individual pages on right side of page!**
+##See individual pages on right side of page ------------------------------------------->
 
 ## Site
 
