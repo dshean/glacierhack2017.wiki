@@ -3,8 +3,10 @@
 * pygeotools
 * packages housed in GitHub repositories 
 
-### Pygeotools - Geodetic mass balance
+### Pygeotools
+- Geodetic mass balance
 
+- Additional tools/capabilities
 
 ### Github workflows + conda/pip  
 - Able to access many+++ tools and create unique environments. 
