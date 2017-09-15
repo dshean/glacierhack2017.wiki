@@ -5,9 +5,11 @@ The Khumbu glacier in Nepal flows south-west from the Everest Massif. Around 40%
 
 **Methods**  
 We used the NASA Ames Stereo Pipeline (ASP) correlator to generate ASP disparity maps.The ASP correlator is fast, memory-efficient, multi-threaded, and generalized. This means it can be used for efficient feature tracking operations on two arbitrary input rasters acquired at different times. The second step involved converting output ASP disparity map to m/yr. We used [vmap.py ](https://github.com/dshean/vmap) function (Shean, D.E.,, 2016). Once we tested this workflow on low-resolution DEMs, we processed the workflow for all possible pairs of DEMs generated for the 2013-2016 period which generated 235 velocity images.
+
 For the code formats, refer to command-line examples [vmap.git](https://github.com/dshean/vmap)
 
-![Figure 1. Workflow for glacier velocity mapping](glacierhack2017/img/sft-workflow.png)
+![Figure 1. Workflow for glacier velocity mapping](https://github.com/dshean/glacierhack2017/blob/master/img/sft-workflow.png)
+
 
 [Figure 2. Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.]  
 
