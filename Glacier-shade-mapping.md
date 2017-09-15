@@ -1,7 +1,7 @@
 ## Geospatial libraries + python + git
 * gdal
 * pygeotools
-* packages housed in GitHub repositories 
+* packages from outside GitHub repositories 
 
 
 ### Pygeotools
