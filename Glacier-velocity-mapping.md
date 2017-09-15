@@ -1,15 +1,15 @@
-**Background**  
+### Background   
 The Hindu Kush-Himalayan (HKH) region holds the largest mass of ice in Central Asia and is highly vulnerable to global climate change, experiencing significant warming (0.21 ± 0.08 ◦C/decade)  over the past few decades (Gautam et al., 2009). There is a strong evidence connecting recession of glacier ice to climatic adjustments associated with global warming.The goal of this #glacierhack session is to build on the findings of previous contributions towards glacier dynamics, glacier velocity measurements in particular by using high-resolution DEM products for the recent period. 
 
 The Khumbu glacier in Nepal flows south-west from the Everest Massif. Around 40% of total coverage is at elevations above 6000 m. Previous field studies in the 1970s yield velocities around 70 m/yr in Everest Base Camp, 30 /yr in Gorak Shep, and 2 m/year in Lobuche. Satellite feature tracking has been applied previously to Himalayan glaciers. A previous study found the lowermost 3-4 km of Khumbu to be stagnant while up glacier flow increases up to ~20 m/yr based on maximum detectable flow based on the 1992/2002 period using ERS-1/-2 SAR (Quincey et al. 2009). 
 
-**Methods**  
+### Methods  
 We used the NASA Ames Stereo Pipeline (ASP) correlator to generate ASP disparity maps.The ASP correlator is fast, memory-efficient, multi-threaded, and generalized. This means it can be used for efficient feature tracking operations on two arbitrary input rasters acquired at different times. The second step involved converting output ASP disparity map to m/yr. We used [vmap.py ](https://github.com/dshean/vmap) function (Shean, D.E.,, 2016). Once we tested this workflow on low-resolution DEMs, we processed the workflow for all possible pairs of DEMs generated for the 2013-2016 period which generated 235 velocity images.
 
 For the code formats, refer to command-line examples [vmap.git](https://github.com/dshean/vmap)
 
 ![Figure 1. Workflow for glacier velocity mapping](https://github.com/dshean/glacierhack2017/blob/master/img/sft-workflow.png)
-**Figure 1. **Workflow for glacier velocity mapping
+**Figure 1.** Workflow for glacier velocity mapping
 
 ![khumbu test run](https://github.com/dshean/glacierhack2017/blob/master/img/khumbu_8m_test.png)
 **Figure 2.** Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.  
@@ -20,14 +20,14 @@ For the code formats, refer to command-line examples [vmap.git](https://github.c
 ![khumbu - sentinel](https://github.com/dshean/glacierhack2017/blob/master/img/Khumbu_16vel_Sentenel.jpeg)
 **Figure 4.** Velocity map for Khumbu between March 13 and November 19, 2016 using Sentinel-2.
 
-**Requirements**  
+### Requirements   
 [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo/#StereoPipeline)  
 [vmap repository](https://github.com/dshean/vmap)  
 
-Optional  
+### Optional  
 [imview repository](https://github.com/dshean/imview)  
 
-**References**  
+### References  
 
 Gautam, R., Hsu, N.C., Lau, K.M., Tsay, S.C. and Kafatos, M., 2009. Enhanced pre‐monsoon warming over the Himalayan‐Gangetic region from 1979 to 2007. Geophysical Research Letters, 36(7).
 
