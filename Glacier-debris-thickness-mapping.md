@@ -24,5 +24,26 @@ where
 - **_&#945;_** is the albedo (0.30),
 - **_&#949;_** is the emissivity (0.95),
 - **_L&#129107;_** is the incoming longwave radiation (W m<sup>-2</sup>),
-- **_&#963;_** is the Stefan-Boltzmann constant (5.67 x 10<sup>-8</sup> W m<sup>-2</sup>K<sup>-4</sup>), and
+- **_&#963;_** is the Stefan-Boltzmann constant (5.67 x 10<sup>-8</sup> W m<sup>-2</sup> K<sup>-4</sup>), and
 - **_T<sub>S</sub>_** is the surface temperature (K).
+
+The latent heat flux is:
+
+![Latent heat flux equation](https://github.com/dshean/glacierhack2017/blob/master/wiki_img/LatentHeatFlux.JPG?raw=true)
+
+where
+- **_&#961;<sub>air</sub>_** is the density of air (1.29 kg m<sup>-3</sup>),
+- **_P_** is the atmospheric pressure (Pa),
+- **_P<sub>0</sub>_** is the atmospheric pressure at sea level (101,325 Pa),
+- **_c_** is the specific heat capacity of air (1010 J kg<sup>-1</sup> K<sup>-1</sup>),
+- **_u_** is the wind speed (m s<sup>-1</sup>),
+- **_T<sub>air</sub>_** is the air temperature 2 m above the surface (K),
+- **_T<sub>s</sub>_** is the surface temperature (K), and
+- **_A_** is the dimensionless transfer coefficient, which is defined as:
+
+![Transfer coefficient](https://github.com/dshean/glacierhack2017/blob/master/wiki_img/TransferCoefficient.JPG?raw=true)
+
+where
+- **_k<sub>vk</sub>_** is von Karman's constant (0.41),
+- **_z_** is the height of meteorological measurements (2 m), and
+- **_z<sub>0</sub>_** is the surface roughness length, assumed to be 0.016 m.
