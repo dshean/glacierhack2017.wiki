@@ -1,7 +1,10 @@
-We utilized Google Earth Engine to map the thickness of debris on the Khumbu Glacier.
+We utilized Google Earth Engine to map the surface temperature and thickness of debris on the Khumbu Glacier.
+
+## Surface Temperature
+David Rounce wrote a surface temperature calculation script in Google Earth Engine.
 
 ## Debris Thickness
-Taryn wrote a debris thickness calculation script in Google Earth Engine. The script is available ```here``` (note: static script generated ```XXXXXXX```).
+Taryn Black wrote a debris thickness calculation script in Google Earth Engine. The script is available ```here``` (note: static script generated ```XXXXXXX```).
 
 ### Data
 
