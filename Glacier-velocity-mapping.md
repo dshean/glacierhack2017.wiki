@@ -11,7 +11,7 @@ For the code formats, refer to command-line examples [vmap.git](https://github.c
 ![Figure 1. Workflow for glacier velocity mapping](https://github.com/dshean/glacierhack2017/blob/master/img/sft-workflow.png)
 **Figure 1.** Workflow for glacier velocity mapping
 
-![khumbu test run](https://github.com/dshean/glacierhack2017/blob/master/img/khumbu_8m_test.png)
+![Khumbu test run](https://github.com/dshean/glacierhack2017/blob/master/img/khumbu_8m_test_run.png)
 **Figure 2.** Velocity map for Khumbu using 8-m DEM for the 2015-2016 period using only one pair of DEMs.  
 
 ![hma median vel](https://github.com/dshean/glacierhack2017/blob/master/img/mosaic-tile-0-median_fig.png)
