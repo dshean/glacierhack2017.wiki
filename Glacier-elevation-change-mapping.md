@@ -1,6 +1,8 @@
-blah
+Goal: calculate elevation changes for Khumbu Glacier for 2002-2017 period.
 
-asdf
+Data: 8 m DEMs derived from WorldView stereo imagery
+
+Tools: Dave's pygeotools
 
 ![](https://github.com/dshean/glacierhack2017/blob/master/img/dhdt_6panel.png)
 
