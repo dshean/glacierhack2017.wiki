@@ -1,0 +1,1 @@
+We utilized Google Earth Engine to map the thickness of debris on the Khumbu Glacier.
