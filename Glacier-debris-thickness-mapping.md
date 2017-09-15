@@ -1,4 +1,14 @@
-We utilized Google Earth Engine to map the surface temperature and thickness of debris on the Khumbu Glacier.
+# The Problem
+Glaciers in High Mountain Asia are losing mass rapidly. Approximately 15-30% of these glaciers, depending on the region, are debris-covered. Previous studies have predicted that by 2100 glaciers in the Everest Region could lose upwards of 95% of their volume (Shea et al., 2015) or as low as 10% (Rowan et al., 2015). In order to improve these projections, accurate estimates of debris thickness are required.
+
+# Our Goal
+Develop an automated open-source method for deriving debris thickness maps for glaciers in High Mountain Asia by leveraging the tools and expertise of the geohackweek.
+
+# Existing Methods
+Debris thickness can be estimated using a debris-covered glacier energy balance model in conjunction with thermal satellite imagery (e.g., Landsat or ASTER) or with geodetic mass balance estimates. The geodetic approach is able to estimate thick debris (> 0.5 m) over stagnant debris-covered glaciers, but performs poorly over active portions of the glacier. The thermal approach on the other hand is not influenced by glacier dynamics, but can only estimate thinner debris (< 0.5 m). Hence, a combination of these two approaches could yield the first accurate estimates of debris thickness over debris-covered glaciers. We chose to focus only on the thermal approach as it is faster, and the imagery is widely available.
+
+# DebrisHack
+We used Google Earth Engine to map the surface temperature and thickness of debris on the Khumbu Glacier.
 
 ## Surface Temperature
 David Rounce wrote a surface temperature calculation script in Google Earth Engine.
