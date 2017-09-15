@@ -11,7 +11,7 @@ Debris thickness can be estimated using a debris-covered glacier energy balance 
 We used Google Earth Engine to map the surface temperature and thickness of debris on the Khumbu Glacier.
 
 ## Surface Temperature
-David Rounce wrote a surface temperature calculation script in Google Earth Engine. The goal was to combine the surface temperature with meteorological data in an energy balance model to estimate debris thickness.  We quickly realized that this goal would be difficult to accomplish in only a couple of days, so we broke it down into parts to make progress.
+David Rounce wrote a surface temperature calculation script in Google Earth Engine. The script is available [here](https://code.earthengine.google.com/20a3afab4883d70ab5f7e2daa556b102) (note: static script generated 2017/09/15 2:36 PDT). The goal was to combine the surface temperature with meteorological data in an energy balance model to estimate debris thickness.  We quickly realized that this goal would be difficult to accomplish in only a couple of days, so we broke it down into parts to make progress.
 
 Surface temperature was estimated from the thermal infrared band (Band 10) from Landsat 8.  This was done for 26 images from 2014 - 2016 between May 15 - October 15.  The first lesson we learned was that any raster math on image collections requires a function or an expression.  We used .map functions to convert the thermal band to Surface temperature.  A cloud mask was then applied to identify reliable pixels.
 
