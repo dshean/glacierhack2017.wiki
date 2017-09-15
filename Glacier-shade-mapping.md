@@ -6,8 +6,12 @@
 ### Pygeotools - Geodetic mass balance
 
 
-### Github workflows + conda/pip
-    - https://github.com/tomderuijter/python-dem-shadows.git
+### Github workflows + conda/pip  
+    - Able to access many+++ tools and create unique environments. 
+    - edit/contribute to existing codes via GitHub
+    - fork -> clone -> install -> edit -> push -> pull -> etc. 
+    - https://github.com/tomderuijter/python-dem-shadows.git. 
+    - ERROR: 'poor/no documentation & errors'
 
 ### Combining methods
 * raster
