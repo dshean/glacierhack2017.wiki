@@ -10,7 +10,7 @@ We identified a common study site to explore: [Khumbu Glacier, Nepal](https://en
 ![Khumbu DEM gallery](https://github.com/dshean/glacierhack2017/blob/master/img/dem_gallery_sm.jpg)
 *Available DEM timestamps*
 
-## Sub-projects (see Wiki pages on right side of page)
+## Sub-projects (see results in pages on right side of page)
 
 ### Velocity mapping
 ### Geodetic glacier mass balance from elevation changes
