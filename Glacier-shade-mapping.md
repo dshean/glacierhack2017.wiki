@@ -16,7 +16,7 @@
   
 - Repository:
     - https://github.com/tomderuijter/python-dem-shadows.git. 
-    - ERROR: 'no/poor documentation & errors'
+    - Issues: no/poor documentation & errors
 
 ### Combining methods
 * raster
