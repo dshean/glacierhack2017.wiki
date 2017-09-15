@@ -1,7 +1,8 @@
-## Geospatial libraries + Python
+## Geospatial libraries + python + git
 * gdal
 * pygeotools
 * packages housed in GitHub repositories 
+
 
 ### Pygeotools
 - Elevation difference
