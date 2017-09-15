@@ -87,3 +87,6 @@ where
 We plug this equation, the net radiation flux, and the sensible heat flux into the surface energy balance equation and invert to solve for debris thickness.
 
 Our function `debris_thickness` calculates debris thickness _d_ using the calculated net radiation flux and sensible heat flux, the defined constants for _G<sub>ratio</sub>_ and _k<sub>eff</sub>_, and an estimated _T<sub>S</sub>_.
+
+## Running the script
+Currently, the script calculates 'debris thickness' for the entire globe. The imagery needs to be filtered down to just the area of the Khumbu Glacier. This should be easy to implement - I just need a polygon to outline the glacier.
