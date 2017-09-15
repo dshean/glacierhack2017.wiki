@@ -20,6 +20,9 @@ For the code formats, refer to command-line examples [vmap.git](https://github.c
 ![khumbu - sentinel](https://github.com/dshean/glacierhack2017/blob/master/img/Khumbu_16vel_Sentenel.jpeg)
 **Figure 4.** Velocity map for Khumbu between March 13 and November 19, 2016 using Sentinel-2.
 
+**Requirements**  
+[NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/intelligent-robotics/ngt/stereo/#StereoPipeline)  
+
 **References**  
 
 Gautam, R., Hsu, N.C., Lau, K.M., Tsay, S.C. and Kafatos, M., 2009. Enhanced pre‐monsoon warming over the Himalayan‐Gangetic region from 1979 to 2007. Geophysical Research Letters, 36(7).
